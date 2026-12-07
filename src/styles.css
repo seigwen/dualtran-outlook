@@ -1,6 +1,16 @@
 :root {
+  color-scheme: dark;
   --bg: #1e1f24; --panel: #26272e; --text: #e8e8ec; --dim: #9a9aa5;
-  --accent: #3b82f6; --danger: #ef4444;
+  --accent: #3b82f6; --danger: #ef4444; --border: #3a3b44; --on-accent: #fff;
+}
+/* Outlook/Office light theme: follow the host instead of staying a dark slab. The dark
+   block above is the fallback for hosts without prefers-color-scheme (old Office). */
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --bg: #f5f6f8; --panel: #ffffff; --text: #1f2328; --dim: #5b6470;
+    --accent: #2563eb; --danger: #dc2626; --border: #d0d7de; --on-accent: #fff;
+  }
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }
@@ -11,7 +21,7 @@ body { background: var(--bg); color: var(--text); font: 13px/1.5 -apple-system, 
 .arrow { color: var(--dim); }
 [dir="rtl"] .arrow { display: inline-block; transform: scaleX(-1); }
 select, input, textarea, button {
-  background: var(--panel); color: var(--text); border: 1px solid #3a3b44;
+  background: var(--panel); color: var(--text); border: 1px solid var(--border);
   border-radius: 6px; padding: 5px 8px; font: inherit; outline: none;
 }
 .lang { width: 58px; text-align: center; }
@@ -20,7 +30,7 @@ textarea { flex: 0 0 30%; resize: none; }
 .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 button { cursor: pointer; }
 button:disabled { opacity: .5; cursor: default; }
-button#translate { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+button#translate { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
 button.ghost { background: transparent; }
 button.link { background: transparent; border: none; font-size: 15px; padding: 2px 4px; }
 .status { color: var(--dim); }
