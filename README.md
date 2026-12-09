@@ -4,6 +4,9 @@ Translate the **selected text** or the **whole message** inside Outlook — with
 or your own AI model (BYOK, 20+ providers). The translation is shown next to the
 original in the task pane; in a draft you can replace the body or insert at the cursor.
 
+**Open source (MPL-2.0)** — audit it, build it, or point the AI engine at any OpenAI-compatible
+endpoint: https://github.com/seigwen/dualtran-outlook
+
 ## Features
 
 - **Read mode** — open a message, press **Translate** in the ribbon, then *Load message*
