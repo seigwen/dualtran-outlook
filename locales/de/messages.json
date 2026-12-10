@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "Wähle vor dem Übersetzen einen KI-Anbieter in den Einstellungen."
-  }
+  },
+  "btnFeedback": { "message": "Ein Problem melden" },
+  "feedbackIntro": { "message": "Einen Fehler gefunden? Öffne ein GitHub-Issue mit bereits eingetragener Version und System — oder schreib uns stattdessen eine E-Mail" },
+  "feedbackOpenIssue": { "message": "GitHub-Issue öffnen" },
+  "feedbackSendEmail": { "message": "E-Mail senden" }
 }

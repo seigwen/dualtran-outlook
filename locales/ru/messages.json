@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "Перед переводом выберите провайдера ИИ в настройках."
-  }
+  },
+  "btnFeedback": { "message": "Сообщить о проблеме" },
+  "feedbackIntro": { "message": "Нашли ошибку? Создайте issue на GitHub — версия и система уже заполнены — или напишите нам на почту" },
+  "feedbackOpenIssue": { "message": "Открыть задачу на GitHub" },
+  "feedbackSendEmail": { "message": "Отправить письмо" }
 }

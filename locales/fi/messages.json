@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "Valitse AI-palveluntarjoaja asetuksista ennen kääntämistä."
-  }
+  },
+  "btnFeedback": { "message": "Ilmoita ongelmasta" },
+  "feedbackIntro": { "message": "Löysitkö virheen? Avaa GitHub-issue, johon versionsi ja järjestelmäsi on jo täytetty — tai lähetä meille sähköpostia." },
+  "feedbackOpenIssue": { "message": "Avaa GitHub-ongelma" },
+  "feedbackSendEmail": { "message": "Lähetä sähköpostia" }
 }

@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "Scegli un provider AI nelle impostazioni prima di tradurre."
-  }
+  },
+  "btnFeedback": { "message": "Segnala un problema" },
+  "feedbackIntro": { "message": "Hai trovato un bug? Apri una segnalazione su GitHub con versione e sistema già compilati — oppure scrivici via email" },
+  "feedbackOpenIssue": { "message": "Apri una issue su GitHub" },
+  "feedbackSendEmail": { "message": "Invia un'email" }
 }

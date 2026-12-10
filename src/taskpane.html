@@ -46,6 +46,11 @@
       <label><span data-i18n="settingApiKey">API key</span> <input id="aiKey" type="password" placeholder="sk-…" /></label>
       <p class="hint" data-i18n="settingsHint">The key stays in this browser (localStorage). Google needs no account.</p>
       <button id="saveSettings" data-i18n="btnSave">Save</button>
+      <div class="feedback">
+        <p class="hint" data-i18n="feedbackIntro">Found a bug? Open a GitHub issue with your version and system already filled in — or email us instead.</p>
+        <button id="feedbackIssue" data-i18n="feedbackOpenIssue">Open a GitHub issue</button>
+        <button id="feedbackEmail">seigwen@gmail.com</button>
+      </div>
     </section>
   </main>
   <script src="i18n.data.js"></script>
@@ -53,6 +58,7 @@
   <script src="languages.js"></script>
   <script src="catalog.js"></script>
   <script src="translate.js"></script>
+  <script src="feedback.js"></script>
   <script src="taskpane.js"></script>
 </body>
 </html>

@@ -14,8 +14,11 @@ const path = require("node:path");
 
 const LOCALES = path.resolve(__dirname, "..", "locales");
 const KEYS = ["providerPlaceholder", "providerRequiredForModel", "providerRequiredError"];
-/** Every catalogue key the pane ships: the pre-existing 38 plus the three above. */
-const BASE_KEY_COUNT = 38;
+/**
+ * Every catalogue key the pane ships: the pre-existing 38, the three SPEC 2.1
+ * keys above and the four feedback-channel keys (FEEDBACK SPEC 1.0.0).
+ */
+const BASE_KEY_COUNT = 42;
 const ENGLISH = {
   providerPlaceholder: "Select a provider",
   providerRequiredForModel: "Select a provider first",

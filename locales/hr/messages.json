@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "Prije prevođenja odaberite pružatelja AI usluge u postavkama."
-  }
+  },
+  "btnFeedback": { "message": "Prijavi problem" },
+  "feedbackIntro": { "message": "Pronašli ste grešku? Otvorite GitHub issue s već ispunjenom verzijom i sustavom — ili nam radije pošaljite e-mail" },
+  "feedbackOpenIssue": { "message": "Otvori GitHub issue" },
+  "feedbackSendEmail": { "message": "Pošalji e-mail" }
 }

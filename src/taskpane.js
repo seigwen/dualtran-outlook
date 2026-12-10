@@ -12,6 +12,7 @@
     copy: $("copy"), status: $("status"), result: $("result"),
     replace: $("replace"), insert: $("insert"),
     settings: $("settings"), panel: $("settingsPanel"),
+    feedbackIssue: $("feedbackIssue"), feedbackEmail: $("feedbackEmail"),
     aiEndpoint: $("aiEndpoint"), aiModel: $("aiModel"), aiKey: $("aiKey"), save: $("saveSettings"),
   };
 
@@ -375,6 +376,19 @@
     el.insert.addEventListener("click", () => writeBody("insert"));
     el.settings.addEventListener("click", () => { el.panel.hidden = !el.panel.hidden; });
     el.save.addEventListener("click", () => { saveSettings(current()); status(t("statusSaved")); });
+
+    // Feedback (FEEDBACK SPEC 1.0.0): the settings panel is the entry. Both
+    // destinations open in the user's browser on an explicit click only.
+    const feedback = window.DualTranFeedback;
+    if (feedback) {
+      const feedbackInfo = () => ({ version: window.DT_VERSION || "0.0.0", platform: feedback.detectPlatform() });
+      if (el.feedbackIssue) {
+        el.feedbackIssue.addEventListener("click", () => window.open(feedback.buildIssueUrl(feedbackInfo()), "_blank"));
+      }
+      if (el.feedbackEmail) {
+        el.feedbackEmail.addEventListener("click", () => window.open(feedback.buildMailtoUrl(feedbackInfo()), "_blank"));
+      }
+    }
     el.input.addEventListener("keydown", (e) => {
       if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) translateNow();
     });

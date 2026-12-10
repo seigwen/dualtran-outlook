@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "تەرجىمە قىلىشتىن بۇرۇن تەڭشەكتىن بىر AI تەمىنلىگۈچىسىنى تاللاڭ."
-  }
+  },
+  "btnFeedback": { "message": "بىر مەسىلىنى دوكلات قىلىڭ" },
+  "feedbackIntro": { "message": "خاتالىق بايقىدىڭىزمۇ؟ GitHub تە نەشرىڭىز ۋە سىستېمىڭىز تولدۇرۇلغان ھالدا مەسىلە ئېچىڭ — ياكى بىزگە ئېلخەت ئەۋەتسىڭىزمۇ بولىدۇ." },
+  "feedbackOpenIssue": { "message": "GitHub مەسىلىسى ئېچىش" },
+  "feedbackSendEmail": { "message": "ئېلخەت ئەۋەتىش" }
 }

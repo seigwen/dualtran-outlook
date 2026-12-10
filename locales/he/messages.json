@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "בחרו ספק AI בהגדרות לפני התרגום."
-  }
+  },
+  "btnFeedback": { "message": "לדווח על בעיה" },
+  "feedbackIntro": { "message": "מצאתם באג? פתחו issue ב-GitHub כשהגרסה והמערכת שלכם כבר ממולאות — או שלחו לנו אימייל במקום" },
+  "feedbackOpenIssue": { "message": "פתיחת בעיה ב-GitHub" },
+  "feedbackSendEmail": { "message": "שליחת אימייל" }
 }

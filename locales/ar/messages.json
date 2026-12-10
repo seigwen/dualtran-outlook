@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "اختر مزود ذكاء اصطناعي في الإعدادات قبل الترجمة."
-  }
+  },
+  "btnFeedback": { "message": "الإبلاغ عن مشكلة" },
+  "feedbackIntro": { "message": "هل وجدت خطأ؟ افتح مشكلة على GitHub مع تعبئة إصدارك ونظامك مسبقًا — أو راسلنا عبر البريد الإلكتروني بدلًا من ذلك." },
+  "feedbackOpenIssue": { "message": "فتح مشكلة على GitHub" },
+  "feedbackSendEmail": { "message": "إرسال بريد إلكتروني" }
 }

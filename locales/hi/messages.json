@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "अनुवाद करने से पहले सेटिंग में AI प्रदाता चुनें।"
-  }
+  },
+  "btnFeedback": { "message": "समस्या के बारे में बताएं" },
+  "feedbackIntro": { "message": "बग मिला? अपना संस्करण और सिस्टम पहले से भरकर GitHub पर issue खोलें — या हमें ईमेल करें।" },
+  "feedbackOpenIssue": { "message": "GitHub issue खोलें" },
+  "feedbackSendEmail": { "message": "ईमेल भेजें" }
 }

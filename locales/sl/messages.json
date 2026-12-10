@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "Pred prevajanjem v nastavitvah izberite ponudnika AI."
-  }
+  },
+  "btnFeedback": { "message": "Prijavite težavo" },
+  "feedbackIntro": { "message": "Našli ste hrošča? Odprite težavo na GitHubu z že izpolnjeno različico in sistemom – ali pa nam raje pišite po e-pošti." },
+  "feedbackOpenIssue": { "message": "Odpri težavo na GitHub" },
+  "feedbackSendEmail": { "message": "Pošlji e-poštno sporočilo" }
 }
