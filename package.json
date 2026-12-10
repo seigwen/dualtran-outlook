@@ -9,10 +9,11 @@
     "validate": "office-addin-manifest validate manifest.xml",
     "conformance": "node scripts/conformance/run.mjs",
     "e2e": "node e2e/run.mjs",
-    "verify": "npm test && npm run i18n:check && npm run e2e && npm run conformance",
+    "verify": "npm test && npm run i18n:check && npm run e2e && npm run feedback && npm run conformance",
     "i18n:build": "node scripts/build-i18n.mjs && node scripts/build-manifest-i18n.mjs",
     "i18n:sync": "node scripts/locale-kit.mjs",
-    "i18n:check": "node scripts/locale-kit.mjs --check"
+    "i18n:check": "node scripts/locale-kit.mjs --check",
+    "feedback": "node --test tests/feedback.test.js"
   },
   "devDependencies": {
     "office-addin-manifest": "^1.13.5",

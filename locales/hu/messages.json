@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "Fordítás előtt válasszon AI-szolgáltatót a beállításokban."
-  }
+  },
+  "btnFeedback": { "message": "Probléma bejelentése" },
+  "feedbackIntro": { "message": "Hibát talált? Nyisson GitHub-issue-t az verzió és rendszer már kitöltve — vagy írjon nekünk e-mailt helyette." },
+  "feedbackOpenIssue": { "message": "GitHub-hiba megnyitása" },
+  "feedbackSendEmail": { "message": "E-mail küldése" }
 }

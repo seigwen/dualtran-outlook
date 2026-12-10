@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "เลือกผู้ให้บริการ AI ในการตั้งค่าก่อนแปล"
-  }
+  },
+  "btnFeedback": { "message": "รายงานปัญหา" },
+  "feedbackIntro": { "message": "พบข้อบกพร่องใช่ไหม เปิด issue บน GitHub พร้อมเวอร์ชันและระบบที่กรอกไว้แล้ว หรือส่งอีเมลถึงเราแทน" },
+  "feedbackOpenIssue": { "message": "เปิด issue บน GitHub" },
+  "feedbackSendEmail": { "message": "ส่งอีเมล" }
 }

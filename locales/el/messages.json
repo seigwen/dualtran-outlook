@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "Επιλέξτε πάροχο AI στις ρυθμίσεις πριν μεταφράσετε."
-  }
+  },
+  "btnFeedback": { "message": "Αναφορά προβλήματος" },
+  "feedbackIntro": { "message": "Βρήκατε κάποιο σφάλμα; Ανοίξτε ένα ζήτημα στο GitHub με την έκδοση και το σύστημά σας ήδη συμπληρωμένα — ή στείλτε μας email." },
+  "feedbackOpenIssue": { "message": "Άνοιγμα ζητήματος στο GitHub" },
+  "feedbackSendEmail": { "message": "Αποστολή email" }
 }

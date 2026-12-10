@@ -66,13 +66,14 @@ const boot = (options = {}) =>
 
 const collate = new Intl.Collator("en", { numeric: true, sensitivity: "base" });
 
-/** src/i18n.data.js is `/* … *​/` then one `window.DT_LOCALES = {...};` assignment. */
+/** src/i18n.data.js is `/* … *​/` then `window.DT_LOCALES = {...};` and `window.DT_VERSION = "…";`. */
 function readLocales() {
   const assignment = i18nData.indexOf("window.DT_LOCALES");
   if (assignment < 0) throw new Error("src/i18n.data.js has no window.DT_LOCALES assignment");
   const source = i18nData
     .slice(assignment)
     .replace(/^\s*window\.DT_LOCALES\s*=\s*/, "")
+    .split(/;\s*window\.DT_VERSION/)[0]
     .replace(/;\s*$/, "");
   return JSON.parse(source);
 }

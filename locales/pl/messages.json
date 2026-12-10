@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "Przed tłumaczeniem wybierz dostawcę AI w ustawieniach."
-  }
+  },
+  "btnFeedback": { "message": "Zgłoś problem" },
+  "feedbackIntro": { "message": "Znalazłeś błąd? Otwórz zgłoszenie na GitHubie z już wypełnioną wersją i systemem — albo napisz do nas e-mailem" },
+  "feedbackOpenIssue": { "message": "Otwórz zgłoszenie na GitHub" },
+  "feedbackSendEmail": { "message": "Wyślij e-mail" }
 }

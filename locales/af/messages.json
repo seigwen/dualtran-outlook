@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "Kies ’n KI-verskaffer in instellings voordat jy vertaal."
-  }
+  },
+  "btnFeedback": { "message": "Rapporteer 'n probleem" },
+  "feedbackIntro": { "message": "Fout gevind? Open 'n GitHub-kwessie met jou weergawe en stelsel reeds ingevul — of stuur eerder vir ons 'n e-pos" },
+  "feedbackOpenIssue": { "message": "Maak 'n GitHub-kwessie oop" },
+  "feedbackSendEmail": { "message": "Stuur 'n e-pos" }
 }

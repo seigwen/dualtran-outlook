@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "翻訳する前に、設定で AI プロバイダーを選択してください。"
-  }
+  },
+  "btnFeedback": { "message": "問題の報告" },
+  "feedbackIntro": { "message": "バグを見つけましたか？バージョンとシステムを入力済みの状態でGitHub issueを作成するか、メールでお知らせください" },
+  "feedbackOpenIssue": { "message": "GitHub issueを開く" },
+  "feedbackSendEmail": { "message": "メールを送信" }
 }

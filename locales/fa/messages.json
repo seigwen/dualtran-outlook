@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "پیش از ترجمه، یک ارائه‌دهنده هوش مصنوعی را در تنظیمات انتخاب کنید."
-  }
+  },
+  "btnFeedback": { "message": "یک مشکل را گزارش کنید" },
+  "feedbackIntro": { "message": "باگ پیدا کردید؟ یک ایشو در GitHub باز کنید که نسخه و سیستم شما از قبل در آن پر شده باشد — یا به‌جایش به ما ایمیل بزنید" },
+  "feedbackOpenIssue": { "message": "باز کردن یک مورد در GitHub" },
+  "feedbackSendEmail": { "message": "ارسال ایمیل" }
 }

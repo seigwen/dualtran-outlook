@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "Veldu AI-þjónustuaðila í stillingum áður en þú þýðir."
-  }
+  },
+  "btnFeedback": { "message": "Tilkynna vandamál" },
+  "feedbackIntro": { "message": "Fannstu villu? Opnaðu GitHub-issue með útgáfunni þinni og kerfinu þegar fyllt út — eða sendu okkur tölvupóst í staðinn." },
+  "feedbackOpenIssue": { "message": "Opna GitHub-mál" },
+  "feedbackSendEmail": { "message": "Senda tölvupóst" }
 }

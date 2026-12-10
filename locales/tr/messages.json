@@ -121,5 +121,9 @@
   },
   "providerRequiredError": {
     "message": "Çeviri yapmadan önce ayarlardan bir yapay zekâ sağlayıcısı seçin."
-  }
+  },
+  "btnFeedback": { "message": "Bir sorun bildir" },
+  "feedbackIntro": { "message": "Bir hata mı buldunuz? Sürümünüz ve sisteminiz önceden doldurulmuş olarak GitHub'da bir sorun bildirin — veya bunun yerine bize e-posta gönderin" },
+  "feedbackOpenIssue": { "message": "GitHub sorunu aç" },
+  "feedbackSendEmail": { "message": "E-posta gönder" }
 }
